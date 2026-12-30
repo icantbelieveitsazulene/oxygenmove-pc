@@ -1,0 +1,12 @@
+[project]
+name = "oxygenmove-pc"
+version = "0.1.0"
+description = "Windows BLE air-mouse receiver for the oxygenmove CMF Watch 3 Pro app"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "wp2apps",
+]
+
+[tool.uv.sources]
+wp2apps = { git = "https://github.com/fmctools/cmf-watch-sdk.git" }
