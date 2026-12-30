@@ -2,6 +2,9 @@
 
 Windows BLE receiver for the **oxygenmove** CMF Watch 3 Pro app.
 
+> [!IMPORTANT]
+> HEY!! This app is vibe-coded btw
+
 Connects to your watch over Bluetooth Low Energy (`channel K` via `wp2apps`), receives `5 Hz` gyroscope batches (`25` samples/sec), and interpolates them into smooth `~120 Hz` Windows mouse cursor movement, Left/Middle/Right clicks, and crown scroll.
 
 ## Setup & Usage (Windows)
